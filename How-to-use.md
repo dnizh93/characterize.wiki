@@ -54,6 +54,7 @@ foreach($output as $o){
 
 <br>
 Hasilnya seperti ini, dibuka di view source google chrome
+
 ```
             Store Bandung 1             
                                         
